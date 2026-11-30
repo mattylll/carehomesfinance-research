@@ -2,6 +2,12 @@
 
 Self-published research by Matt Lenzie / Care Homes Finance. Contact: enquiries@carehomesfinance.co.uk.
 
+## Homes and beds by council area, June 2026
+
+[Care Home Finance 2026: Comparing Homes and Beds by Council Area](https://observablehq.com/@matt-l/care-home-finance-2026-comparing-homes-and-beds-by-council-area)
+
+This interactive notebook compares registered homes and beds across the 152 English council areas supplied with the [Care Home Finance Report 2026](https://carehomesfinance.co.uk/reports/care-home-finance-2026/). Kent has 17 more homes than Hampshire, while Hampshire has 315 more registered beds. Search and sorting show how the two count rankings differ, with a complete local report, CSVs and calculation code available to download. The counts describe registered capacity at 3 June 2026, not occupied beds or local care need. The local rows contain two fewer homes than the national narrative; that difference remains unresolved. The regional chart below compares average home size at a broader geography. Both are by Matt Lenzie for Care Homes Finance and use the same source programme.
+
 ## Care home size by region, June 2026
 
 [Care Home Finance 2026: Care Home Size by Region](https://www.datawrapper.de/_/O74qP/)
