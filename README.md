@@ -2,6 +2,12 @@
 
 Self-published research by Matt Lenzie / Care Homes Finance. Contact: enquiries@carehomesfinance.co.uk.
 
+## Single-home providers and bed capacity, June 2026
+
+[Care Home Finance 2026: Single-Home Providers and Bed Capacity](https://slides.com/constructioncapital/care-home-finance-2026-single-home-providers-and-bed-capacity)
+
+This six-slide report compares two national measures from the [Care Home Finance Report 2026](https://carehomesfinance.co.uk/reports/care-home-finance-2026/): 5,519 of 7,211 registered provider entities run one home (76.5%), while the source attributes 38.7% of registered beds to them. A provider entity can belong to a larger business group. The shares describe registrations and capacity at 3 June 2026, not independent ownership, occupancy or access to finance. The report includes the calculations, scope, sources and CQC Open Government Licence attribution. The council-area counts and regional means below answer different geographical questions. These are related analyses by Matt Lenzie for Care Homes Finance using the same source programme, not independent surveys.
+
 ## Homes and beds by council area, June 2026
 
 [Care Home Finance 2026: Comparing Homes and Beds by Council Area](https://observablehq.com/@matt-l/care-home-finance-2026-comparing-homes-and-beds-by-council-area)
