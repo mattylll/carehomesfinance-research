@@ -2,6 +2,12 @@
 
 Self-published research by Matt Lenzie / Care Homes Finance. Contact: enquiries@carehomesfinance.co.uk.
 
+## Care homes and outstanding charges, 2026
+
+[Care Home Finance 2026: Care Homes and Outstanding Charges](https://www.canva.com/design/DAHdI4RzXE8/Xb41Txhq7rqoJSf49wQTwQ/view?utm_content=DAHdI4RzXE8&utm_campaign=designshare&utm_medium=link2&utm_source=uniquelinks&utlId=haa4eb5e60a)
+
+This six-page report separates coverage of the provider-to-company match from the charge statistic within that matched group. Providers for 13,470 of the 14,878 nationally registered homes matched to a company, giving 90.5% coverage. Among those matched homes, the source reports that 71.2% have a provider with an outstanding charge. The [Care Home Finance Report 2026](https://carehomesfinance.co.uk/reports/care-home-finance-2026/#the-borrowers-a-sector-of-small-owners) supplies these aggregates; its [methods](https://carehomesfinance.co.uk/reports/care-home-finance-2026/#method) define the England register at 3 June 2026 and company snapshot at 1 October 2026. The national total includes 103 dormant registrations. A provider charge does not establish security over each home or an unpaid balance. The [provider-capacity report](#single-home-providers-and-bed-capacity-june-2026) explains entity definitions, while the [charge-age note](#age-of-outstanding-bridging-charges-october-2026) examines a narrower charge subset. All share Matt Lenzie's authorship and the same source programme, rather than providing independent corroboration.
+
 ## Single-home providers and bed capacity, June 2026
 
 [Care Home Finance 2026: Single-Home Providers and Bed Capacity](https://slides.com/constructioncapital/care-home-finance-2026-single-home-providers-and-bed-capacity)
